@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-11-29T17:42:35.460748+00:00 · Status: **partial**
+Stand: 2026-11-29T23:22:07.573188+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -24,6 +24,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 |---|---:|---:|---:|---|
 | GUNN | 23.884% | offen | 0.257 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | XP | 18.068% | offen | 1.75 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IQMX | 17.576% | offen | 3.042 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | VERA | 16.136% | offen | 1.459 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | SNDK | 15.963% | offen | 1.117 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | AYA | 15.005% | offen | 1.261 | BEREITS GESTIEGEN / DATEN PRÜFEN |
@@ -41,7 +42,6 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | EQPT | 10.068% | offen | 0.375 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | EGO | 10.051% | offen | 0.632 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PPTA | 9.993% | offen | 0.78 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LFTO | 9.878% | offen | 1.415 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
