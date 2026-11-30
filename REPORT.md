@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-11-30T04:23:27.865678+00:00 · Status: **partial**
+Stand: 2026-11-30T16:05:12.353070+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| GUNN | 23.884% | offen | 0.257 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| XP | 18.068% | offen | 1.75 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| VERA | 16.136% | offen | 1.459 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SNDK | 15.963% | offen | 1.117 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AYA | 15.005% | offen | 1.261 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| COHR | 14.068% | offen | 0.883 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AXTI | 13.727% | offen | 0.794 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ELPC | 13.359% | offen | 0.826 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SA | 13.323% | offen | 0.945 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SKE | 12.38% | offen | 0.762 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| EXK | 11.889% | offen | 1.072 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ITUB | 11.337% | offen | 1.273 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SBS | 11.317% | offen | 1.158 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ANT | 10.98% | offen | 0.381 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AAOI | 10.481% | offen | 0.643 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MAAS | 10.417% | offen | 0.176 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| EQPT | 10.068% | offen | 0.375 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| EGO | 10.051% | offen | 0.632 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PPTA | 9.993% | offen | 0.78 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LFTO | 9.878% | offen | 1.415 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SMMT | 88.899% | offen | 4.682 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LIND | 24.561% | offen | 9.841 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KRSA | 13.129% | offen | 0.648 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PANW | 10.105% | offen | 0.508 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| STX | 9.596% | offen | 0.349 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NEO | 9.436% | offen | 0.302 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IQMX | 9.214% | offen | 1.318 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WDC | 9.034% | offen | 0.358 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| VSXY | 8.893% | offen | 0.215 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| COHR | 8.499% | offen | 0.511 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IESC | 8.485% | offen | 0.261 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CIFR | 8.349% | offen | 0.343 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| VSAT | 8.269% | offen | 0.193 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FORM | 8.234% | offen | 0.183 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NET | 8.23% | offen | 0.412 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ANT | 8.206% | offen | 0.244 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FLEX | 8.105% | offen | 0.215 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IREN | 8.082% | offen | 0.775 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CLS | 7.963% | offen | 0.332 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ASTS | 7.896% | offen | 0.527 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
