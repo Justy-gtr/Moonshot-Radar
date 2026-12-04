@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-03T03:13:22.830159+00:00 · Status: **partial**
+Stand: 2026-12-04T04:33:56.267143+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -16,32 +16,33 @@ Stand: 2026-12-03T03:13:22.830159+00:00 · Status: **partial**
 
 ## Originalmeldungen · letzte 24 Stunden
 
-Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beachten.
+- **ORIGINALMELDUNG PRÜFEN** · [FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer](http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer)
+  Quelle: FDA · Feedzeit: 2026-12-03T16:11:03+00:00 · entdeckt: 2026-12-04T04:33:56.267143+00:00
 
 ## Momentum-Beobachtungen · keine Handelssignale
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| MAAS | 26.779% | offen | 0.934 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SMMT | 17.93% | offen | 3.247 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NWL | 17.747% | offen | 4.19 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ARGX | 16.102% | offen | 3.184 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INFQ | 13.896% | offen | 1.443 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GTLB | 12.907% | offen | 5.544 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| QNT | 12.191% | offen | 1.562 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MWH | 12.061% | offen | 3.139 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PBLS | 11.85% | offen | 1.047 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| USAR | 11.66% | offen | 1.969 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PTRN | 11.189% | offen | 1.88 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PI | 10.86% | offen | 1.213 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LYCA | 10.685% | offen | 1.409 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CDNA | 10.07% | offen | 1.197 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TXG | 9.52% | offen | 0.529 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LFTO | 9.345% | offen | 8.586 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TDS | 9.302% | offen | 0.709 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HNGE | 9.217% | offen | 0.824 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALMR | 8.861% | offen | 1.579 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CHA | 8.851% | offen | 1.904 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NTSK | 30.756% | offen | 4.03 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QNT | 27.643% | offen | 5.119 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IONQ | 20.32% | offen | 3.445 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BIIB | 18.708% | offen | 4.989 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FFIV | 18.142% | offen | 3.641 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LSCC | 18.086% | offen | 4.848 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SAIL | 17.652% | offen | 2.058 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 16.4% | offen | 2.108 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RGTI | 16.12% | offen | 3.6 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QLYS | 15.366% | offen | 1.453 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ZS | 14.271% | offen | 2.076 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PANW | 14.17% | offen | 2.991 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LYCA | 13.621% | offen | 1.316 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRWD | 13.53% | offen | 2.181 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QBTS | 13.433% | offen | 3.518 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NET | 13.234% | offen | 2.798 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MAAS | 12.783% | offen | 0.63 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SAIC | 12.779% | offen | 4.134 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SNDK | 12.268% | offen | 1.656 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NBIS | 12.246% | offen | 1.245 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
