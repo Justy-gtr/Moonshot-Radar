@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-06T10:14:27.668959+00:00 · Status: **partial**
+Stand: 2026-12-06T18:46:10.606731+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| ATRC | 23.888% | offen | 2.205 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ATRC | 23.888% | offen | 2.23 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | S | 19.977% | offen | 3.735 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DOCU | 15.068% | offen | 3.493 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DOCU | 15.068% | offen | 3.507 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | VSXY | 9.616% | offen | 2.323 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FTNT | 8.306% | offen | 1.881 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TTAN | 8.076% | offen | 0.957 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AKAM | 7.275% | offen | 1.472 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ETON | 6.92% | offen | 2.476 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DFTX | 6.832% | offen | 1.141 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FTNT | 8.306% | offen | 1.936 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TTAN | 8.076% | offen | 0.958 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AKAM | 7.275% | offen | 1.473 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ETON | 6.92% | offen | 2.485 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DFTX | 6.832% | offen | 1.142 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PBLS | 6.106% | offen | 0.793 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PACS | 6.094% | offen | 0.927 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PLSE | 6.056% | offen | 0.898 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ULTA | 5.883% | offen | 2.305 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PLSE | 6.056% | offen | 0.899 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ULTA | 5.883% | offen | 2.306 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | F | 5.83% | offen | 1.624 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | COO | 5.677% | offen | 1.309 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | CALY | 5.44% | offen | 1.958 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AVAH | 5.061% | offen | 1.123 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NLST | 5.41% | offen | 1.292 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AVAH | 5.061% | offen | 1.124 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | HRB | 5.051% | offen | 1.356 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ATEX | 5.01% | offen | 1.215 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KRSA | 4.983% | offen | 1.925 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ATEX | 5.01% | offen | 1.219 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
