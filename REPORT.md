@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-05T20:51:52.170461+00:00 · Status: **partial**
+Stand: 2026-12-06T01:59:01.428155+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -38,10 +38,10 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | F | 5.83% | offen | 1.624 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | COO | 5.677% | offen | 1.309 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | CALY | 5.44% | offen | 1.958 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NLST | 5.41% | offen | 1.288 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | AVAH | 5.061% | offen | 1.123 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | HRB | 5.051% | offen | 1.356 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | ATEX | 5.01% | offen | 1.215 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KRSA | 4.983% | offen | 1.925 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
