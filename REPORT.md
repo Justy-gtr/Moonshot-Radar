@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-08T20:17:39.178306+00:00 · Status: **partial**
+Stand: 2026-12-09T04:53:38.212621+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-08T20:17:39.178306+00:00 · Status: **partial**
 
 | Quelle | Status | Einträge | Lücke/Fehler |
 |---|---|---:|---|
-| FDA | error | 0 | HTTPError: HTTP Error 404: Not Found |
+| FDA | ok | 20 | keine erkannte; Vollständigkeit nicht garantiert |
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| BAH | 4.072% | offen | 2.013 | MOMENTUM PRÜFEN |
-| VRSK | 3.84% | offen | 1.687 | MOMENTUM PRÜFEN |
-| MPLX | 3.84% | offen | 1.774 | MOMENTUM PRÜFEN |
-| FFIV | 3.658% | offen | 1.796 | MOMENTUM PRÜFEN |
-| MANU | 15.54% | offen | 10.749 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FRHC | 14.97% | offen | 3.366 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| UNFI | 12.354% | offen | 1.53 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SAIL | 11.307% | offen | 3.985 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| WLY | 11.265% | offen | 1.212 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CHTR | 10.992% | offen | 1.422 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| OC | 10.291% | offen | 2.365 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| EXTR | 9.982% | offen | 1.368 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| APP | 9.344% | offen | 1.467 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MOD | 9.304% | offen | 2.002 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FTNT | 9.181% | offen | 1.37 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FSLY | 9.096% | offen | 0.59 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| QLYS | 8.423% | offen | 0.869 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CMCSA | 8.327% | offen | 1.183 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RBRK | 8.201% | offen | 0.872 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DDOG | 8.17% | offen | 1.3 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FRHC | 20.682% | offen | 4.095 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MANU | 13.897% | offen | 12.49 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| UNFI | 13.854% | offen | 2.208 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WLY | 13.326% | offen | 2.323 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CHTR | 11.48% | offen | 1.849 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| APP | 11.397% | offen | 2.068 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SAIL | 11.116% | offen | 4.921 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ATEN | 9.711% | offen | 2.516 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FTNT | 9.6% | offen | 1.895 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| OC | 9.523% | offen | 3.242 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| EXTR | 9.445% | offen | 2.392 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FSLY | 9.307% | offen | 0.905 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BB | 8.594% | offen | 1.177 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CMCSA | 8.545% | offen | 1.704 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 8.437% | offen | 1.273 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QLYS | 8.219% | offen | 1.257 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MOD | 8.204% | offen | 2.69 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TTD | 8.175% | offen | 0.813 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DDOG | 8.154% | offen | 1.743 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FROG | 7.618% | offen | 1.142 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
