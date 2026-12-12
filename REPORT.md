@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-11T17:05:45.324996+00:00 · Status: **partial**
+Stand: 2026-12-12T08:43:13.196140+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -16,32 +16,33 @@ Stand: 2026-12-11T17:05:45.324996+00:00 · Status: **partial**
 
 ## Originalmeldungen · letzte 24 Stunden
 
-Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beachten.
+- **ORIGINALMELDUNG PRÜFEN** · [FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency](http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency)
+  Quelle: FDA · Feedzeit: 2026-12-11T22:29:40+00:00 · entdeckt: 2026-12-12T08:43:13.196140+00:00
 
 ## Momentum-Beobachtungen · keine Handelssignale
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| ULCC | 18.016% | offen | 0.597 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALGT | 13.518% | offen | 0.299 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALK | 12.721% | offen | 0.754 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| UAL | 11.155% | offen | 0.757 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MMYT | 10.566% | offen | 0.449 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| VSEC | 10.542% | offen | 0.432 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LTM | 10.146% | offen | 1.397 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AAL | 9.857% | offen | 0.625 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LSCC | 9.827% | offen | 0.663 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LUV | 9.233% | offen | 0.503 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RYAAY | 9.125% | offen | 0.573 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AERO | 8.79% | offen | 0.582 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AFRM | 8.501% | offen | 0.609 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CPA | 8.317% | offen | 0.781 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LI | 8.31% | offen | 0.863 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CORT | 8.277% | offen | 0.665 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BIDU | 8.153% | offen | 1.018 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DAL | 8.121% | offen | 0.58 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SHOP | 7.695% | offen | 0.686 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DUOL | 7.361% | offen | 0.524 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TRLN | 16.931% | offen | 5.229 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AGLT | 14.074% | offen | 1.469 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ULCC | 13.913% | offen | 2.334 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MMYT | 13.179% | offen | 1.929 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALK | 11.495% | offen | 1.385 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| UAL | 10.808% | offen | 1.874 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALGT | 10.578% | offen | 1.29 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SHOP | 10.315% | offen | 9.947 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SEZL | 9.902% | offen | 1.332 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LTM | 9.797% | offen | 2.283 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AAL | 9.306% | offen | 1.388 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ARQT | 8.983% | offen | 0.793 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LSCC | 8.98% | offen | 2.202 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RIVN | 8.81% | offen | 1.429 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| VSEC | 8.76% | offen | 1.558 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AVGO | 8.721% | offen | 2.166 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SITM | 8.682% | offen | 1.365 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AERO | 7.968% | offen | 2.553 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CORT | 7.965% | offen | 1.576 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LIFE | 7.913% | offen | 4.852 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
