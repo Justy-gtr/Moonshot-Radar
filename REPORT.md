@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-14T04:58:41.851182+00:00 · Status: **partial**
+Stand: 2026-12-14T22:20:48.957527+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-14T04:58:41.851182+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 100 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 90 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| TRLN | 16.931% | offen | 4.917 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AGLT | 14.074% | offen | 1.465 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ULCC | 13.913% | offen | 2.286 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MMYT | 13.179% | offen | 1.902 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALK | 11.495% | offen | 1.376 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| UAL | 10.808% | offen | 1.852 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALGT | 10.578% | offen | 1.284 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SHOP | 10.315% | offen | 8.761 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SEZL | 9.902% | offen | 1.325 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LTM | 9.797% | offen | 2.238 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| IQMX | 9.474% | offen | 2.702 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AAL | 9.306% | offen | 1.382 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ARQT | 8.983% | offen | 0.828 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LSCC | 8.98% | offen | 2.165 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RIVN | 8.81% | offen | 1.429 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| VSEC | 8.76% | offen | 1.544 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AVGO | 8.721% | offen | 2.185 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SITM | 8.682% | offen | 1.358 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AERO | 7.968% | offen | 2.493 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CORT | 7.965% | offen | 1.563 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BRVE | 24.446% | offen | 2.856 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IQMX | 20.192% | offen | 10.605 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ORKA | 16.264% | offen | 5.552 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MAAS | 12.92% | offen | 0.706 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PRM | 11.504% | offen | 8.515 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| XE | 10.296% | offen | 1.631 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| COAG | 9.663% | offen | 0.889 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SKYD | 9.632% | offen | 1.513 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LQDA | 8.216% | offen | 0.65 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LNC | 7.364% | offen | 2.42 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CTRI | 7.255% | offen | 1.176 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FRVO | 6.794% | offen | 0.87 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DDOG | 6.441% | offen | 1.387 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PCG | 6.181% | offen | 1.262 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TARS | 6.1% | offen | 0.769 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KRSA | 6.068% | offen | 2.815 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LYCA | 6.043% | offen | 1.076 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ACAD | 6.027% | offen | 2.05 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KEP | 5.912% | offen | 1.203 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| INCY | 5.902% | offen | 1.306 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
