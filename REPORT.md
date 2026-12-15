@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-14T22:20:48.957527+00:00 · Status: **partial**
+Stand: 2026-12-15T16:06:18.547602+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-14T22:20:48.957527+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 90 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 71 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| BRVE | 24.446% | offen | 2.856 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| IQMX | 20.192% | offen | 10.605 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ORKA | 16.264% | offen | 5.552 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MAAS | 12.92% | offen | 0.706 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PRM | 11.504% | offen | 8.515 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| XE | 10.296% | offen | 1.631 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| COAG | 9.663% | offen | 0.889 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SKYD | 9.632% | offen | 1.513 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LQDA | 8.216% | offen | 0.65 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LNC | 7.364% | offen | 2.42 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CTRI | 7.255% | offen | 1.176 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FRVO | 6.794% | offen | 0.87 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DDOG | 6.441% | offen | 1.387 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PCG | 6.181% | offen | 1.262 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TARS | 6.1% | offen | 0.769 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KRSA | 6.068% | offen | 2.815 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LYCA | 6.043% | offen | 1.076 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ACAD | 6.027% | offen | 2.05 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KEP | 5.912% | offen | 1.203 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INCY | 5.902% | offen | 1.306 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RLAY | 17.065% | offen | 1.455 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MANE | 12.303% | offen | 0.816 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QNT | 11.635% | offen | 0.469 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ABVX | 10.678% | offen | 0.705 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| HSAI | 9.238% | offen | 0.849 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ORCL | 8.96% | offen | 1.332 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| VSAT | 8.067% | offen | 0.316 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CBRS | 7.463% | offen | 0.327 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IQMX | 7.378% | offen | 1.783 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FSLY | 6.528% | offen | 0.118 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ARM | 5.986% | offen | 0.284 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NET | 5.953% | offen | 1.124 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 5.927% | offen | 0.26 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRWV | 5.234% | offen | 0.393 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BB | 5.071% | offen | 0.387 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KOD | 5.001% | offen | 0.834 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| XERS | 4.979% | offen | 0.303 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| INFQ | 4.894% | offen | 0.335 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IONQ | 4.842% | offen | 0.29 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SMTC | 4.821% | offen | 0.156 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
