@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-18T07:22:30.434129+00:00 · Status: **partial**
+Stand: 2026-12-18T14:11:43.761700+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-18T07:22:30.434129+00:00 · Status: **partial**
 
 | Quelle | Status | Einträge | Lücke/Fehler |
 |---|---|---:|---|
-| FDA | error | 0 | HTTPError: HTTP Error 401: Unauthorized |
+| FDA | ok | 20 | keine erkannte; Vollständigkeit nicht garantiert |
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| AGLT | 23.833% | offen | 2.359 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BMNR | 17.355% | offen | 1.258 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GLXY | 16.186% | offen | 1.764 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CRDO | 15.665% | offen | 1.412 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALAB | 14.657% | offen | 1.205 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AGLT | 23.833% | offen | 2.303 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BMNR | 17.355% | offen | 1.27 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GLXY | 16.186% | offen | 1.739 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRDO | 15.665% | offen | 1.414 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALAB | 14.657% | offen | 1.21 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PENG | 14.071% | offen | 0.723 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KMX | 13.901% | offen | 2.627 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SITM | 13.888% | offen | 1.142 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INFQ | 13.844% | offen | 1.119 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MXL | 13.617% | offen | 0.85 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BRVE | 13.28% | offen | 1.249 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALGM | 13.261% | offen | 1.182 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CIFR | 12.898% | offen | 1.897 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASTS | 12.771% | offen | 0.984 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ARM | 12.77% | offen | 2.151 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TEM | 12.712% | offen | 1.269 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INIO | 12.599% | offen | 0.961 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HOOD | 12.121% | offen | 1.262 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AAOI | 12.0% | offen | 1.143 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TTMI | 11.969% | offen | 0.959 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KMX | 13.901% | offen | 2.58 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SITM | 13.888% | offen | 1.152 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| INFQ | 13.844% | offen | 1.135 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MXL | 13.617% | offen | 0.861 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BRVE | 13.28% | offen | 1.292 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALGM | 13.261% | offen | 1.18 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CIFR | 12.898% | offen | 1.866 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ASTS | 12.771% | offen | 0.987 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ARM | 12.77% | offen | 2.118 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TEM | 12.712% | offen | 1.274 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| INIO | 12.599% | offen | 0.975 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| HOOD | 12.121% | offen | 1.276 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AAOI | 12.0% | offen | 1.137 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TTMI | 11.969% | offen | 0.955 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
