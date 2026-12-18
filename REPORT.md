@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-18T14:11:43.761700+00:00 · Status: **partial**
+Stand: 2026-12-18T19:03:20.212762+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -16,32 +16,35 @@ Stand: 2026-12-18T14:11:43.761700+00:00 · Status: **partial**
 
 ## Originalmeldungen · letzte 24 Stunden
 
-Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beachten.
+- **ORIGINALMELDUNG PRÜFEN** · [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
+  Quelle: FDA · Feedzeit: 2026-12-18T16:47:26+00:00 · entdeckt: 2026-12-18T19:03:20.212762+00:00
+- **ORIGINALMELDUNG PRÜFEN** · [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
+  Quelle: FDA · Feedzeit: 2026-12-18T14:23:07+00:00 · entdeckt: 2026-12-18T19:03:20.212762+00:00
 
 ## Momentum-Beobachtungen · keine Handelssignale
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| AGLT | 23.833% | offen | 2.303 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BMNR | 17.355% | offen | 1.27 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GLXY | 16.186% | offen | 1.739 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CRDO | 15.665% | offen | 1.414 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALAB | 14.657% | offen | 1.21 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PENG | 14.071% | offen | 0.723 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KMX | 13.901% | offen | 2.58 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SITM | 13.888% | offen | 1.152 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INFQ | 13.844% | offen | 1.135 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MXL | 13.617% | offen | 0.861 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BRVE | 13.28% | offen | 1.292 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALGM | 13.261% | offen | 1.18 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CIFR | 12.898% | offen | 1.866 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASTS | 12.771% | offen | 0.987 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ARM | 12.77% | offen | 2.118 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TEM | 12.712% | offen | 1.274 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| INIO | 12.599% | offen | 0.975 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HOOD | 12.121% | offen | 1.276 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AAOI | 12.0% | offen | 1.137 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TTMI | 11.969% | offen | 0.955 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QNT | 14.326% | offen | 1.253 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IQMX | 14.188% | offen | 8.035 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RGTI | 13.733% | offen | 1.02 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LEGN | 13.199% | offen | 2.394 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IONQ | 9.697% | offen | 0.954 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ATEN | 9.282% | offen | 1.43 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QBTS | 8.906% | offen | 0.967 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NTSK | 8.407% | offen | 1.27 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LIFE | 8.27% | offen | 1.183 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CLF | 8.044% | offen | 0.697 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CORZ | 7.919% | offen | 0.727 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RDDT | 7.918% | offen | 0.864 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| APP | 7.666% | offen | 0.769 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FLY | 7.488% | offen | 0.474 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CCL | 7.312% | offen | 1.567 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KMX | 7.213% | offen | 0.992 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BB | 7.131% | offen | 3.02 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WULF | 7.129% | offen | 0.78 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RCL | 6.961% | offen | 0.474 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CHTR | 6.939% | offen | 0.493 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
