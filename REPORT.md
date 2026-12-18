@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-17T22:35:10.804548+00:00 · Status: **partial**
+Stand: 2026-12-18T01:44:14.061285+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -25,7 +25,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | AGLT | 23.833% | offen | 2.359 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | BMNR | 17.355% | offen | 1.258 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | GLXY | 16.186% | offen | 1.764 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CRDO | 15.664% | offen | 1.412 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRDO | 15.665% | offen | 1.412 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | ALAB | 14.657% | offen | 1.205 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PENG | 14.071% | offen | 0.723 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | KMX | 13.901% | offen | 2.627 | BEREITS GESTIEGEN / DATEN PRÜFEN |
