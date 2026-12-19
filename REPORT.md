@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-19T07:04:04.899193+00:00 · Status: **partial**
+Stand: 2026-12-19T13:09:09.332239+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-19T07:04:04.899193+00:00 · Status: **partial**
 
 | Quelle | Status | Einträge | Lücke/Fehler |
 |---|---|---:|---|
-| FDA | ok | 20 | keine erkannte; Vollständigkeit nicht garantiert |
+| FDA | error | 0 | HTTPError: HTTP Error 404: Not Found |
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -27,26 +27,26 @@ Stand: 2026-12-19T07:04:04.899193+00:00 · Status: **partial**
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| LBTYB | 22.302% | offen | 2.432 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RGTI | 17.422% | offen | 1.975 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| QNT | 16.243% | offen | 2.25 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ANT | 12.778% | offen | 2.527 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FLY | 12.243% | offen | 1.351 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| QBTS | 11.803% | offen | 1.775 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DAN | 11.674% | offen | 4.375 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| IONQ | 11.104% | offen | 1.562 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LUMN | 9.731% | offen | 2.127 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RBRK | 9.667% | offen | 2.072 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| APP | 9.249% | offen | 2.519 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ATEN | 9.084% | offen | 5.477 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| WULF | 9.02% | offen | 1.218 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NTSK | 9.018% | offen | 3.178 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CECO | 8.929% | offen | 2.098 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LFTO | 8.924% | offen | 2.56 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BSP | 8.886% | offen | 2.104 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CLF | 8.867% | offen | 1.438 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BB | 8.625% | offen | 4.22 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASTS | 8.32% | offen | 1.115 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LBTYB | 22.302% | offen | 2.378 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RGTI | 17.422% | offen | 1.945 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QNT | 16.243% | offen | 2.207 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ANT | 12.778% | offen | 2.353 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FLY | 12.243% | offen | 1.343 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| QBTS | 11.803% | offen | 1.753 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DAN | 11.674% | offen | 4.155 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IONQ | 11.104% | offen | 1.548 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LUMN | 9.731% | offen | 2.09 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 9.667% | offen | 2.037 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| APP | 9.249% | offen | 2.459 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ATEN | 9.084% | offen | 5.119 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WULF | 9.02% | offen | 1.214 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NTSK | 9.018% | offen | 3.071 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CECO | 8.929% | offen | 2.062 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LFTO | 8.924% | offen | 2.499 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BSP | 8.886% | offen | 2.068 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CLF | 8.867% | offen | 1.428 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BB | 8.625% | offen | 4.01 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ASTS | 8.32% | offen | 1.113 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
