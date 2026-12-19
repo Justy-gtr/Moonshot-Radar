@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-19T13:09:09.332239+00:00 · Status: **partial**
+Stand: 2026-12-19T17:43:05.869719+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -8,7 +8,7 @@ Stand: 2026-12-19T13:09:09.332239+00:00 · Status: **partial**
 
 | Quelle | Status | Einträge | Lücke/Fehler |
 |---|---|---:|---|
-| FDA | error | 0 | HTTPError: HTTP Error 404: Not Found |
+| FDA | ok | 20 | keine erkannte; Vollständigkeit nicht garantiert |
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
@@ -18,10 +18,6 @@ Stand: 2026-12-19T13:09:09.332239+00:00 · Status: **partial**
 
 - **ORIGINALMELDUNG PRÜFEN** · [FDA Grants First Authorizations for Xylazine Detection Tests for Human Use](http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use)
   Quelle: FDA · Feedzeit: 2026-12-18T22:34:36+00:00 · entdeckt: 2026-12-19T07:04:04.899193+00:00
-- **ORIGINALMELDUNG PRÜFEN** · [FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer](http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer)
-  Quelle: FDA · Feedzeit: 2026-12-18T16:47:26+00:00 · entdeckt: 2026-12-18T19:03:20.212762+00:00
-- **ORIGINALMELDUNG PRÜFEN** · [FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues](http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through)
-  Quelle: FDA · Feedzeit: 2026-12-18T14:23:07+00:00 · entdeckt: 2026-12-18T19:03:20.212762+00:00
 
 ## Momentum-Beobachtungen · keine Handelssignale
 
