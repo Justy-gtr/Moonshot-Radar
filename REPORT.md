@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-21T23:40:39.263153+00:00 · Status: **partial**
+Stand: 2026-12-22T04:24:33.207621+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -26,7 +26,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | ASTS | 16.75% | offen | 3.257 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | LYNX | 15.675% | offen | 2.94 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | HAWK | 12.69% | offen | 2.664 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RIVN | 10.263% | offen | 1.525 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RIVN | 10.262% | offen | 1.525 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | ONDS | 10.043% | offen | 1.45 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | PBLS | 9.376% | offen | 1.453 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | SDGR | 9.374% | offen | 0.83 | BEREITS GESTIEGEN / DATEN PRÜFEN |
