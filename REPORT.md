@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-22T04:24:33.207621+00:00 · Status: **partial**
+Stand: 2026-12-22T12:01:07.860760+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| AGLT | 19.867% | offen | 2.353 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASTS | 16.75% | offen | 3.257 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LYNX | 15.675% | offen | 2.94 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HAWK | 12.69% | offen | 2.664 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RIVN | 10.262% | offen | 1.525 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ONDS | 10.043% | offen | 1.45 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PBLS | 9.376% | offen | 1.453 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SDGR | 9.374% | offen | 0.83 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| XE | 9.253% | offen | 3.633 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NOVT | 9.149% | offen | 1.409 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CSGP | 8.766% | offen | 1.122 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CAR | 8.754% | offen | 1.163 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HSAI | 8.724% | offen | 1.929 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| RBLX | 8.671% | offen | 1.745 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| U | 8.39% | offen | 1.59 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PS | 8.18% | offen | 1.925 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PRAX | 8.094% | offen | 1.548 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CALX | 7.966% | offen | 1.375 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KRMN | 7.96% | offen | 0.758 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| XPEV | 7.807% | offen | 1.632 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AGLT | 19.867% | offen | 2.282 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ASTS | 16.75% | offen | 3.126 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LYNX | 15.675% | offen | 2.831 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| HAWK | 12.69% | offen | 2.608 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RIVN | 10.262% | offen | 1.505 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ONDS | 10.043% | offen | 1.451 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PBLS | 9.376% | offen | 1.437 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SDGR | 9.374% | offen | 0.837 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| XE | 9.253% | offen | 3.467 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NOVT | 9.149% | offen | 1.412 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CSGP | 8.766% | offen | 1.119 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CAR | 8.754% | offen | 1.159 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| HSAI | 8.724% | offen | 1.895 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBLX | 8.671% | offen | 1.716 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| U | 8.39% | offen | 1.561 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PS | 8.18% | offen | 1.949 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PRAX | 8.094% | offen | 1.533 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CALX | 7.966% | offen | 1.365 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| KRMN | 7.96% | offen | 0.766 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| XPEV | 7.807% | offen | 1.611 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
