@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-22T23:53:28.548043+00:00 · Status: **partial**
+Stand: 2026-12-23T05:50:17.730488+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-22T23:53:28.548043+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 48 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 47 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -26,7 +26,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | DAO | 9.503% | offen | 3.81 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | USAR | 7.308% | offen | 3.408 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | TREX | 6.179% | offen | 1.294 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MSTR | 6.088% | offen | 1.492 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MSTR | 6.088% | offen | 1.491 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | IQMX | 5.913% | offen | 1.719 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | KBR | 5.869% | offen | 1.875 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | VSNT | 5.568% | offen | 1.912 | BEREITS GESTIEGEN / DATEN PRÜFEN |
@@ -41,7 +41,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | AMRZ | 4.338% | offen | 2.049 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | APPN | 4.326% | offen | 0.687 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | FRO | 4.257% | offen | 0.586 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ECO | 4.198% | offen | 0.562 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WEGZY | 4.217% | offen | 0.134 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
