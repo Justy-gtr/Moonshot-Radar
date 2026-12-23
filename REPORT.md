@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-23T19:21:41.193377+00:00 · Status: **partial**
+Stand: 2026-12-23T23:47:01.646501+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-23T19:21:41.193377+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 59 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 97 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| BSM | 4.684% | offen | 1.817 | MOMENTUM PRÜFEN |
-| AB | 3.187% | offen | 1.687 | MOMENTUM PRÜFEN |
-| USAR | 22.016% | offen | 6.146 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ALM | 13.473% | offen | 1.923 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SA | 12.361% | offen | 1.636 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MP | 10.385% | offen | 4.941 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ANT | 10.155% | offen | 0.479 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ABVX | 9.327% | offen | 0.558 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CRWV | 6.691% | offen | 0.438 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| WING | 6.491% | offen | 0.381 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ERAS | 6.308% | offen | 0.325 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| APLD | 6.227% | offen | 0.536 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FRVO | 5.795% | offen | 0.363 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| VERA | 5.583% | offen | 0.269 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| FTAI | 4.829% | offen | 0.722 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SMCI | 4.677% | offen | 0.355 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CLF | 4.605% | offen | 0.579 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ACAD | 4.556% | offen | 0.332 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| KOD | 4.491% | offen | 0.293 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BIP | 4.258% | offen | 0.956 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SA | 14.545% | offen | 2.4 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ANT | 10.925% | offen | 0.637 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALM | 10.299% | offen | 2.832 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| APLD | 8.427% | offen | 0.852 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ABVX | 7.754% | offen | 1.083 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ERAS | 7.735% | offen | 0.647 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| VERA | 7.633% | offen | 0.721 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WING | 7.154% | offen | 0.744 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| POWI | 6.952% | offen | 1.202 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRWV | 6.639% | offen | 0.727 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| COLD | 6.111% | offen | 0.841 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AXTI | 5.842% | offen | 0.692 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ACAD | 5.833% | offen | 0.769 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BKD | 5.75% | offen | 0.727 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WULF | 5.645% | offen | 0.882 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| DRVN | 5.532% | offen | 0.9 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SMCI | 5.466% | offen | 0.588 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FRVO | 5.376% | offen | 0.641 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| COHR | 5.269% | offen | 0.735 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GPK | 5.269% | offen | 0.788 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
