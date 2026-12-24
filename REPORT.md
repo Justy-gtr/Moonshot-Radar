@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-24T17:39:55.052496+00:00 · Status: **partial**
+Stand: 2026-12-24T22:13:45.059331+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-24T17:39:55.052496+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 48 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 42 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| MAAS | 25.281% | offen | 1.887 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AGLT | 22.283% | offen | 2.705 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ONDS | 11.596% | offen | 0.73 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LYCA | 9.977% | offen | 0.1 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| IREN | 9.842% | offen | 0.757 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| XE | 9.245% | offen | 0.918 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GLXY | 8.749% | offen | 0.477 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MSTR | 7.572% | offen | 1.087 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GNRC | 7.023% | offen | 0.812 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| HSAI | 6.484% | offen | 1.402 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TPR | 6.15% | offen | 0.679 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MGNI | 5.365% | offen | 0.472 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| IOND | 5.319% | offen | 0.132 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BMNR | 4.959% | offen | 0.709 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| WIX | 4.862% | offen | 0.286 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GLNG | 4.654% | offen | 0.334 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AXON | 4.345% | offen | 0.375 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LYFT | 4.25% | offen | 0.37 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SPHR | 4.229% | offen | 0.174 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NESR | 4.223% | offen | 0.18 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AGLT | 22.834% | offen | 3.115 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MAAS | 18.943% | offen | 2.496 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LYCA | 10.193% | offen | 0.213 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ONDS | 10.0% | offen | 0.889 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GLXY | 8.85% | offen | 0.685 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IREN | 8.617% | offen | 0.874 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| XE | 7.393% | offen | 1.081 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MSTR | 7.312% | offen | 1.33 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GNRC | 6.41% | offen | 1.073 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TPR | 5.792% | offen | 0.877 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| HSAI | 5.711% | offen | 1.539 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MGNI | 5.619% | offen | 0.628 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| WIX | 4.8% | offen | 0.441 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| IOND | 4.758% | offen | 0.209 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| USAR | 4.725% | offen | 2.471 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GLNG | 4.608% | offen | 0.45 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MFP | 4.211% | offen | 0.547 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| U | 4.107% | offen | 0.416 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LVS | 3.976% | offen | 0.764 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| LYFT | 3.974% | offen | 0.575 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
