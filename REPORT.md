@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-29T08:27:39.214227+00:00 · Status: **partial**
+Stand: 2026-12-29T16:45:21.684674+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -8,11 +8,11 @@ Stand: 2026-12-29T08:27:39.214227+00:00 · Status: **partial**
 
 | Quelle | Status | Einträge | Lücke/Fehler |
 |---|---|---:|---|
-| FDA | error | 0 | HTTPError: HTTP Error 401: Unauthorized |
+| FDA | ok | 20 | keine erkannte; Vollständigkeit nicht garantiert |
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 29 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 31 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,26 +22,26 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| NLST | 17.041% | offen | 3.923 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| USAR | 13.126% | offen | 6.639 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| PLBL | 8.264% | offen | 1.125 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| YOU | 6.544% | offen | 1.378 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CIFR | 5.66% | offen | 0.752 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BOOT | 5.621% | offen | 1.56 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASML | 4.282% | offen | 0.889 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DLTR | 4.256% | offen | 1.135 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AB | 4.219% | offen | 2.496 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BSP | 4.153% | offen | 0.694 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| CDLR | 4.052% | offen | 1.1 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NWL | 3.86% | offen | 0.591 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| LRCX | 3.842% | offen | 0.776 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ONTO | 3.722% | offen | 0.571 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ASO | 3.655% | offen | 1.309 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GFS | 3.638% | offen | 0.723 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| TRMD | 3.592% | offen | 0.867 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ANF | 3.568% | offen | 1.415 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| MZTI | 3.555% | offen | 0.749 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| DG | 3.519% | offen | 0.914 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NLST | 4.16% | offen | 2.058 | MOMENTUM PRÜFEN |
+| USAR | 3.699% | offen | 3.501 | MOMENTUM PRÜFEN |
+| IONQ | 10.433% | offen | 1.584 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| MRNA | 6.858% | offen | 0.29 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| TXG | 5.361% | offen | 0.313 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| REPL | 5.344% | offen | 0.206 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BEP | 4.802% | offen | 0.715 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| OKTA | 4.667% | offen | 0.269 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PBF | 4.539% | offen | 0.156 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 4.501% | offen | 0.44 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NMM | 4.384% | offen | 0.871 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ALM | 4.113% | offen | 0.483 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| INSW | 3.897% | offen | 0.274 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CMBT | 3.842% | offen | 0.603 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| YOU | 3.802% | offen | 0.956 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| PARR | 3.736% | offen | 0.153 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RUN | 3.546% | offen | 0.285 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| CRCT | 3.516% | offen | 0.266 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| FRO | 3.513% | offen | 0.278 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| S | 3.445% | offen | 0.29 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
