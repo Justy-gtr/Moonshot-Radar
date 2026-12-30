@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-30T02:58:00.950240+00:00 · Status: **partial**
+Stand: 2026-12-30T10:34:10.057332+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -12,7 +12,7 @@ Stand: 2026-12-30T02:58:00.950240+00:00 · Status: **partial**
 | SEC 8-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC 6-K | error | 0 | HTTPError: HTTP Error 403: Forbidden |
 | SEC Finanzierung | error | 0 | HTTPError: HTTP Error 403: Forbidden |
-| Yahoo Tagesgewinner | ok | 40 | keine erkannte; Vollständigkeit nicht garantiert |
+| Yahoo Tagesgewinner | ok | 39 | keine erkannte; Vollständigkeit nicht garantiert |
 
 ## Originalmeldungen · letzte 24 Stunden
 
@@ -22,7 +22,6 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
-| NGL | 12.346% | offen | 2.027 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | IONQ | 8.387% | offen | 2.587 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | BEP | 6.922% | offen | 2.745 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | MRNA | 6.89% | offen | 0.626 | BEREITS GESTIEGEN / DATEN PRÜFEN |
@@ -42,6 +41,7 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | FRO | 4.108% | offen | 0.757 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | EXTR | 4.089% | offen | 1.029 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | AKAM | 4.016% | offen | 0.641 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| RBRK | 3.959% | offen | 1.051 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
