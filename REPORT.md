@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-31T03:50:59.245815+00:00 · Status: **partial**
+Stand: 2026-12-31T11:43:16.932173+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -23,25 +23,25 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 | Symbol | Tagesänderung | Seit vorherigem Scan | Tagesvolumen / Ø ganzer Tag | Status |
 |---|---:|---:|---:|---|
 | RGC | 16.34% | offen | 1.293 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| AVPT | 13.491% | offen | 2.592 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| AVPT | 13.491% | offen | 2.526 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | BB | 11.66% | offen | 2.992 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | RBRK | 10.173% | offen | 2.042 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | NTSK | 8.171% | offen | 1.502 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | S | 7.736% | offen | 2.738 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | FSLY | 6.696% | offen | 0.994 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | IONQ | 5.835% | offen | 2.423 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| SNAP | 5.735% | offen | 0.882 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| SNAP | 5.735% | offen | 0.884 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | RDWR | 5.672% | offen | 1.146 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | CVLT | 5.275% | offen | 1.583 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | NET | 4.898% | offen | 0.987 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ESTC | 4.793% | offen | 0.954 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| OKTA | 4.763% | offen | 1.46 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ESTC | 4.793% | offen | 0.955 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| OKTA | 4.763% | offen | 1.45 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | TENB | 4.655% | offen | 1.128 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| GEN | 4.59% | offen | 1.24 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| JBS | 4.542% | offen | 1.196 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| GEN | 4.59% | offen | 1.236 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| JBS | 4.542% | offen | 1.192 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | SAIL | 4.465% | offen | 1.195 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | NTNX | 4.361% | offen | 0.893 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| ABT | 4.169% | offen | 1.199 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| ABT | 4.169% | offen | 1.195 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 
 Kurse in Rohdaten mit Originalwährung und Zeitstempel. EUR-Umrechnung erst mit geprüftem Wechselkurs. Tagesänderung ist nicht die Reaktion seit einer Nachricht.
 
