@@ -1,6 +1,6 @@
 # Moonshot Radar · Forschungs-Eingang
 
-Stand: 2026-12-30T23:30:58.860614+00:00 · Status: **partial**
+Stand: 2026-12-31T03:50:59.245815+00:00 · Status: **partial**
 
 **Keine Kaufalarme. Keine belegte Trefferquote.** Frische Meldung bedeutet nicht frühe Kurschance.
 
@@ -24,9 +24,9 @@ Keine zeitlich zuordenbaren Meldungen im erfassten Fenster. Quellenstatus beacht
 |---|---:|---:|---:|---|
 | RGC | 16.34% | offen | 1.293 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | AVPT | 13.491% | offen | 2.592 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| BB | 11.66% | offen | 2.993 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| BB | 11.66% | offen | 2.992 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | RBRK | 10.173% | offen | 2.042 | BEREITS GESTIEGEN / DATEN PRÜFEN |
-| NTSK | 8.171% | offen | 1.503 | BEREITS GESTIEGEN / DATEN PRÜFEN |
+| NTSK | 8.171% | offen | 1.502 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | S | 7.736% | offen | 2.738 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | FSLY | 6.696% | offen | 0.994 | BEREITS GESTIEGEN / DATEN PRÜFEN |
 | IONQ | 5.835% | offen | 2.423 | BEREITS GESTIEGEN / DATEN PRÜFEN |
